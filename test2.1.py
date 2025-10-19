@@ -3,7 +3,6 @@ from sklearn.model_selection import train_test_split
 from sklearn.ensemble import BaggingClassifier, AdaBoostClassifier, RandomForestClassifier
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.metrics import accuracy_score
-
 # 简单版本 - 只做基本比较
 df = pd.read_excel("iris.xlsx")
 X = df.drop(columns=['target'])
