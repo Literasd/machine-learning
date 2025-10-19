@@ -15,7 +15,6 @@ df = pd.read_excel('iris.xlsx')
 df['species'] = df['target'].map({'setosa': '山鸢尾',
                                    'versicolor': '变色鸢尾',
                                    'virginica': '维吉尼亚鸢尾'})
-
 # 2. 散点图
 plt.figure(figsize=(7, 5))
 sns.scatterplot(data=df, x='petal_length', y='petal_width',
